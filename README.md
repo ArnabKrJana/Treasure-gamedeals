@@ -34,9 +34,41 @@ Companion Backend: [Treasure Backend Repository](https://github.com/ArnabKrJana/
 
 ---
 
-## 2. System Architecture & Workflows
+## 2. App Demo & Visual Showcase
 
-### 2.1 End-to-End System Blueprint
+<p align="center">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" target="_blank">
+    <img src="https://img.youtube.com/vi/XwtVrEoRZl8/hqdefault.jpg" alt="Watch Treasure App Demo Video" width="300">
+  </a>
+  <br><br>
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo Video on YouTube">
+  </a>
+</p>
+
+<br>
+
+### Screenshots
+
+<p align="center">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_1.png" width="31%" alt="Home Discovery Screen">
+  </a>
+  &nbsp;
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_2.png" width="31%" alt="Game Details & Overlays">
+  </a>
+  &nbsp;
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_3.png" width="31%" alt="Settings & Cloud Backups">
+  </a>
+</p>
+
+---
+
+## 3. System Architecture & Workflows
+
+### 3.1 End-to-End System Blueprint
 
 ```mermaid
 flowchart LR
@@ -84,7 +116,7 @@ flowchart LR
 
 ---
 
-### 2.2 Offline-First Paging 3 Architecture (`RemoteMediator`)
+### 3.2 Offline-First Paging 3 Architecture (`RemoteMediator`)
 
 Categorized deals (Hot Deals, Lowest Price Ever, Mac Deals, Linux Deals) are loaded seamlessly with bidirectional network and disk coordination:
 
@@ -121,7 +153,7 @@ sequenceDiagram
 
 ---
 
-### 2.3 Asynchronous Google Drive Wallpaper Pipeline
+### 3.3 Asynchronous Google Drive Wallpaper Pipeline
 
 Treasure allows users to backup 4K screenshots and desktop wallpapers directly to their private Google Drive storage without consuming local device storage or mobile bandwidth:
 
@@ -165,7 +197,7 @@ sequenceDiagram
 
 ---
 
-## 3. Core Feature Highlights
+## 4. Core Feature Highlights
 
 | Feature | Technical Implementation | Highlights |
 | :--- | :--- | :--- |
@@ -178,7 +210,7 @@ sequenceDiagram
 
 ---
 
-## 4. Repository Structure & Package Documentation Index
+## 5. Repository Structure & Package Documentation Index
 
 Every individual package within the `:app` module features an exhaustive, standalone technical guide detailing its architecture, file taxonomy, sequence flows, and threading models.
 
@@ -199,7 +231,7 @@ Every individual package within the `:app` module features an exhaustive, standa
 
 ---
 
-## 5. Getting Started & Build Instructions
+## 6. Getting Started & Build Instructions
 
 ### Prerequisites
 - **Android Studio Ladybug (2024.2.1)** or newer
@@ -230,18 +262,6 @@ Every individual package within the `:app` module features an exhaustive, standa
    ```bash
    ./gradlew assembleDebug
    ```
-
----
-
-## 6. Screenshots & Visual Showcase
-
-<p align="center">
-  <img src="assets/screenshots/screenshot_1.png" width="31%" alt="Home Discovery Screen">
-  &nbsp;
-  <img src="assets/screenshots/screenshot_2.png" width="31%" alt="Game Details & Overlays">
-  &nbsp;
-  <img src="assets/screenshots/screenshot_3.png" width="31%" alt="Settings & Cloud Backups">
-</p>
 
 ---
 
