@@ -233,14 +233,34 @@ Every individual package within the `:app` module features an exhaustive, standa
 
 ---
 
-## 6. Screenshots & Visual Showcase
+## 6. App Demo & Visual Showcase
 
 <p align="center">
-  <img src="assets/screenshots/screenshot_1.png" width="31%" alt="Home Discovery Screen">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" target="_blank">
+    <img src="https://img.youtube.com/vi/XwtVrEoRZl8/hqdefault.jpg" alt="Watch Treasure App Demo Video" width="300">
+  </a>
+  <br><br>
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo Video on YouTube">
+  </a>
+</p>
+
+<br>
+
+### Screenshots
+
+<p align="center">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_1.png" width="31%" alt="Home Discovery Screen">
+  </a>
   &nbsp;
-  <img src="assets/screenshots/screenshot_2.png" width="31%" alt="Game Details & Overlays">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_2.png" width="31%" alt="Game Details & Overlays">
+  </a>
   &nbsp;
-  <img src="assets/screenshots/screenshot_3.png" width="31%" alt="Settings & Cloud Backups">
+  <a href="https://youtube.com/shorts/XwtVrEoRZl8?feature=share" title="Watch Demo Video on YouTube">
+    <img src="assets/screenshots/screenshot_3.png" width="31%" alt="Settings & Cloud Backups">
+  </a>
 </p>
 
 ---
